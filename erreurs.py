@@ -1,4 +1,4 @@
-"""Membre 5 : contrôle des saisies."""
+"""Membre 5 EYAA BARHOUMI : contrôle des saisies."""
 
 
 def saisir_texte(message):
