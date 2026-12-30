@@ -1,4 +1,4 @@
-"""Membre 2 : lecture et écriture du fichier JSON."""
+"""Membre 2 WADII BOUAZIZI : lecture et écriture du fichier JSON."""
 import json
 import os
 
