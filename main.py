@@ -1,4 +1,4 @@
-"""Membre 3 : menu principal."""
+"""Membre 3 YASSINE GABOUJA : menu principal."""
 from api import chercher_livres
 from stockage import charger, sauvegarder
 from recherche import afficher, rechercher, compter
