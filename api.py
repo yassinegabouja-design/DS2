@@ -1,4 +1,4 @@
-"""Membre 1 : accès à l'API Open Library."""
+"""Membre 1 OMYMA MAAMOUN : accès à l'API Open Library."""
 import requests
 
 URL = "https://openlibrary.org/search.json"
